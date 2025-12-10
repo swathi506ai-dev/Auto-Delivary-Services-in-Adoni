@@ -1,0 +1,53 @@
+body {
+    background: yellow;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+header {
+    padding: 20px;
+}
+
+h1 {
+    color: red;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.banner-img {
+    width: 300px;
+    border-radius: 15px;
+}
+
+.services {
+    margin-top: 30px;
+}
+
+h2 {
+    color: black;
+    font-size: 26px;
+}
+
+.service-item {
+    margin: 20px auto;
+    width: 300px;
+}
+
+.service-img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid black;
+}
+
+.contact {
+    margin-top: 40px;
+}
+
+.mobile {
+    font-size: 30px;
+    font-weight: bold;
+    color: red;
+    margin-top: 10px;
+}
